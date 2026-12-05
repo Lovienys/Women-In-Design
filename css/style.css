@@ -1,6 +1,6 @@
 
 body {
-    background: #f7f7f7;
+    background: #ffeacf;
     color: #333333;
     font-family: "Jaini Purva", system-ui;
 }
@@ -20,31 +20,31 @@ h1, h2, blockquote {
 
 h1 {font-size: 7.594rem;
     line-height: 1.1;
-    color: #394b13;
+    color: #8f0644;
     margin: 5rem 0 1rem 0;}
 
 h2 {font-size: 2.250rem;
     margin: 6rem 0 2rem 0;}
 
 header h2 {
-    font-family: "Merriweather Sans", sans-serif;
+    font-family: "Jaini Purva", system-ui;
     font-weight: 300;
     color: #333333;
     font-style: oblique;
     margin: 1rem 0 4rem 0;} 
 
-header p 
-    {font-family: "Merriweather Sans", sans-serif;
+header p {
+   font-family: "Jaini Purva", system-ui;
     font-size: 1.5rem;
     font-weight: 300;
-    color: #743B09;}
+    color: #667e05;}
 
 p, blockquote {
     margin-bottom: 1.5rem;
     line-height: 1.5}
 
 blockquote {
-    font-family: "Merriweather", serif;
+    font-family: "Jaini Purva", system-ui;
     line-height: 1.6;
     font-style: italic;
     font-size: 1.5rem;
@@ -56,7 +56,7 @@ blockquote {
 /*-- navigation --*/
 
 .responsivenav {
-    background: #743B09;
+    background: #004678;
     padding-bottom: 10px;
     /* font-display: flex; */
     display: flex;
@@ -66,25 +66,25 @@ blockquote {
 
 #logo {
     font-size: 2rem;
-    color: #f7f7f7;
+    color: #ffeacf;
     
     font-weight: 600;
     padding-left: 35px;
 }
 
 #logo p {
-    font-family: 'Merriweather', serif;
+    font-family: 'Jaini Purva', system-ui;
 }
 
 /*-- STYLING LINKS --*/
 
 a {
-    color: #743B09;
+    color: #667e05;
     text-decoration: none;
     border-bottom: 2px dotted;
     font-weight: 600;}
 a:hover {
-    color: #AE821C;
+    color: #8f0644;
     transition: all 0.3s ease-in-out;}
 
 nav {
@@ -107,19 +107,19 @@ nav ul li {
 nav a {
     border-bottom: none;
     text-decoration: none; /* ADD THIS */
-    color: #f7f7f7;
+    color: #ffeacf;
     padding: 10px;
 }
 
 nav a:hover {
-    color: #fbd681;
+    color: #667e05;
     transition: all 0.3s ease-in-out;
 }
 
 
 
 .light {
-    background: #fbd681;
+    background: #2178b6;
     padding: 3rem 0;
 } 
 
@@ -133,14 +133,14 @@ nav a:hover {
 } 
 
 footer {
-   background: #333333;
-   color: #f7f7f7;
+   background: #8f0644;
+   color: #ffeacf;
    text-align: center;
    padding: 3rem 0;
 } 
 footer a {
-    color: #fbd681;
+    color: #2178b6;
 }
 footer a:hover {
-    color: #f7f7f7;
+    color: #ffeacf;
 }
