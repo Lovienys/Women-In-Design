@@ -16,7 +16,7 @@ h1, h2 {
     font-family: "Jaini Purva", system-ui;}
 
 h1, h2, blockquote {
-  color: #640530;}
+  color: #027291;}
 
 h1 {font-size: 7.594rem;
     line-height: 1.1;
@@ -119,8 +119,8 @@ nav a:hover {
 
 
 .light {
-    background: #2178b6;
-    padding: 3rem 0;
+    background: #e06294;
+    padding: 3rem 5rem 3rem 0rem;
 } 
 
 .books ul {
